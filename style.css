@@ -1,0 +1,123 @@
+/* Jairam.Store design */
+
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Poppins,sans-serif;color:#12104a;min-height:100vh}
+#app{width:622px;position:relative}
+u{text-decoration:none}i.fa-solid,i.fa-brands{margin-right:3px}
+header{margin:4px 12px;height:40px;border:1px solid #e8e4f6;border-radius:6px;background:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 12px;font-size:7px;font-weight:700}
+header img{width:31px;height:31px}.brand{display:flex;align-items:center;gap:5px;font:italic 700 18px JRBrand,"Times New Roman",serif;color:#5312d0;margin-right:6px}
+.on{background:#5312d0;color:#fff;border-radius:4px;padding:6px 7px;border-bottom:2px solid #f97316}
+.hero{position:relative;margin:0 12px;height:138px;border-radius:8px;background:linear-gradient(110deg,#fbf9ff 30%,#e9dcff 68%,#a98bf5)}
+.hero>*{position:absolute}.big{left:19px;top:37px;font-size:52px;color:#5312d0}
+h1{left:98px;top:16px;font-size:25px;font-weight:800;white-space:nowrap}h1 em{font-style:normal;color:#5312d0}
+h2{left:98px;top:52px;font-size:12.5px;white-space:nowrap}p.s{left:98px;top:70px;font-size:7.6px;font-weight:600}
+.start{left:115px;top:89px;background:#f9560b;color:#fff;border-radius:20px;width:142px;height:28px;font-size:9px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:4px}
+.art{left:364px;top:3px;width:160px;height:128px;mix-blend-mode:multiply;-webkit-mask-image:radial-gradient(closest-side,#000 82%,transparent)}
+.sale{right:11px;top:21px;background:#e11d2e;color:#fff;font-weight:800;font-size:11px;padding:3px 9px;transform:rotate(38deg);border-radius:3px}
+.best{right:19px;top:66px;width:54px;height:54px;border-radius:50%;background:#5312d0;border:1px dashed #fff;color:#fff;font-size:9px;font-weight:800;display:grid;place-content:center;text-align:center;line-height:1.3}
+.title{display:flex;justify-content:space-between;align-items:center;margin:0 12px;height:28px;font-size:10.5px;font-weight:700}.title i{color:#5312d0}
+.pill{background:#5312d0;color:#fff;border-radius:20px;font-size:7px;padding:4px 12px;font-weight:700}.pill i{color:#fff}
+.cats{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin:0 12px}
+.cat{height:70px;border:1px solid #0001;border-radius:6px;text-align:center;font-size:6.5px}.cat img{width:78px;height:47px;display:block;margin:4px auto 3px;mix-blend-mode:multiply}
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:7px 6px;margin:0 12px}
+.prod{height:128px;background:#fff;border:1px solid #e5e1f2;border-radius:6px;text-align:center;padding-top:2px}
+.prod img{width:89px;height:61px;display:block;margin:auto}.prod b{display:block;font-size:7px;line-height:11px}
+.prod span{display:block;color:#5312d0;font-size:10.5px;font-weight:800;line-height:16px}
+.prod u{display:block;margin:3px 11px;background:#5312d0;color:#fff;border-radius:4px;font-size:6.8px;font-weight:700;line-height:22px}
+.pages{display:flex;justify-content:center;gap:6px;margin-top:8px}
+.pages div{width:26px;height:26px;border:1px solid #ddd8ee;background:#fff;border-radius:4px;display:grid;place-content:center;font-size:8.5px;font-weight:700}
+.pages .a{background:#5312d0;color:#fff}.pages .n{width:42px}
+.back{width:104px;margin:7px auto 8px;text-align:center;padding:6px;font-size:8.5px}
+.two{display:flex;gap:8px;margin:0 12px}.box{background:#fff;border:1px solid #e5e1f2;border-radius:6px;padding:3px}
+.bar{background:linear-gradient(90deg,#6514d8,#4a08c4);color:#fff;border-radius:4px;height:29px;display:flex;align-items:center;gap:9px;padding-left:16px;font-size:8.8px;font-weight:700}
+.f{margin:8px 13px 0;border:1px solid #d9d6e8;border-radius:3px;height:25px;padding:0 8px;display:flex;align-items:center;gap:8px;font-size:7px;color:#778}.f i{font-size:11px}
+.soc{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:0 3px 3px}.soc div{height:34px;border-radius:4px;color:#fff;display:flex;align-items:center;justify-content:center;gap:6px;font-size:8.8px;font-weight:700}.soc i{font-size:14px}
+footer{margin-top:8px;height:49px;background:linear-gradient(170deg,#6a17e0 45%,#3b07a8 46%);color:#fff;display:flex;align-items:center;justify-content:center;font-size:8.5px;font-weight:700}
+footer span{padding:0 17px;border-right:1px solid #fff5}footer em{margin-left:80px;font-size:7.5px}
+.pay{background:#000;text-align:center;padding:4px}.pay img{width:440px;display:block;margin:auto}
+
+/* ===== MOBILE ===== */
+:where(body.m) header{height:auto;flex-wrap:wrap;justify-content:center;gap:8px 13px;padding:8px;font-size:9.5px;margin:6px 8px}
+:where(body.m) header .brand{width:100%;justify-content:center;font-size:24px}
+:where(body.m) .hero{height:auto;margin:0 8px;padding:10px;text-align:center}
+:where(body.m) .hero>*{position:static}
+:where(body.m) .hero .big,:where(body.m) .sale,:where(body.m) .best{display:none}
+:where(body.m) h1{font-size:27px}
+:where(body.m) h2{font-size:13px}
+:where(body.m) p.s{font-size:9px}
+:where(body.m) .art{width:170px;height:120px;display:block;margin:4px auto}
+:where(body.m) .start{margin:auto;font-size:11px}
+:where(body.m) .cats{grid-template-columns:repeat(3,1fr);margin:0 8px}
+:where(body.m) .cat{height:78px;font-size:8px}
+:where(body.m) .title{margin:0 9px;height:34px;font-size:12.5px}
+:where(body.m) .grid{grid-template-columns:1fr 1fr;margin:0 8px}
+:where(body.m) .prod{height:165px}
+:where(body.m) .prod img{width:117px;height:80px}
+:where(body.m) .prod b{font-size:10px;line-height:15px}
+:where(body.m) .prod span{font-size:14px;line-height:20px}
+:where(body.m) .prod u{font-size:10px;line-height:28px}
+:where(body.m) .two{flex-direction:column;margin:0 8px}
+:where(body.m) .two>div{width:100%!important}
+:where(body.m) .two>.box{height:250px!important}
+:where(body.m) footer{flex-wrap:wrap;height:auto!important;padding:14px 8px;gap:11px 22px;font-size:11px}
+:where(body.m) .pay img{width:100%}
+:where(body.m) .pay+div{flex-wrap:wrap;justify-content:center!important;gap:9px 14px;font-size:9.5px!important}
+:where(body.m) .pay+div span{width:100%;text-align:center}
+.si{font-size:14px;width:25px;height:25px;border-radius:50%;display:grid;place-content:center}.si i{margin:0!important}.si.o{background:#e9ebef;outline:2px solid #5312d0}.big-s{margin:0 12px 4px;height:32px;background:#e9ebef;border-radius:5px;display:flex;align-items:center;gap:8px;padding:0 13px;font-size:10px;color:#667}.big-s i{font-size:13px;color:#111}header .brand img{width:36px;height:36px}
+:where(body.m) .big-s{margin:0 8px 8px;height:44px;font-size:13px}
+:where(body.m) .big-s i{font-size:16px}
+:where(body.m) .si{font-size:18px;width:30px;height:30px}
+
+/* ===== THEMES (rang yahan se) ===== */
+html{background-color:var(--bg,#eef0ff);background-position:top;background-size:100% auto;background-repeat:repeat}
+body{color:var(--ink)}
+header,.prod,.box,.title,.pages div:not(.a),.cat,.tp{background:var(--panel)!important;backdrop-filter:blur(18px) saturate(1.6);-webkit-backdrop-filter:blur(18px) saturate(1.6);border:1px solid var(--line)!important;color:var(--ink)!important}
+header{border-radius:18px!important;height:auto;min-height:44px}
+header>span,header .nav>span{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:6px 8px;box-shadow:inset 0 1px 0 #fff6}
+header .on{background:var(--acc)!important;color:#fff!important;border-radius:20px}
+header .si{width:27px;height:27px;padding:0;border-radius:50%}
+.brand,.prod span,.title i,h1 em,.big{color:var(--acc)!important}.title .pill i{color:#fff!important}
+.title{border-radius:20px;padding:0 4px 0 10px;margin-top:4px!important;margin-bottom:4px!important}
+.hero{background:var(--panel)!important;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid var(--line);color:var(--ink)!important;border-radius:18px!important}
+.prod,.cat,.box{border-radius:14px!important}.cat{padding-top:1px}.cat img{mix-blend-mode:normal;border-radius:10px}
+.prod img{background:#fff;border-radius:10px;object-fit:contain}.art{mix-blend-mode:normal!important;border-radius:14px;-webkit-mask-image:none!important}
+.on,.pill,.prod u,.pages .a{background:var(--acc)!important}
+footer{height:49px}:where(body.m) footer{height:auto}
+body.glass header,body.glass .prod,body.glass .title,body.glass .cat,body.glass .hero{box-shadow:inset 0 1px 1px #fff9,0 6px 18px #0003}
+body.glass .brand,body.glass .prod span,body.glass .title i,body.glass h1 em,body.glass .big{color:#fff!important}body.glass .title .pill i{color:#fff!important}body.glass{text-shadow:0 1px 3px #0007}
+
+/* ===== buttons, form, popup (kaam karne wale hisse) ===== */
+[role=button]{cursor:pointer;-webkit-tap-highlight-color:transparent;user-select:none}
+[role=button]:focus-visible,button:focus-visible{outline:2px solid #f97316;outline-offset:1px}
+a{color:inherit;cursor:pointer}
+body.t .grid,body.t .cats{grid-template-columns:repeat(3,1fr)}body.t .cat img{width:110px}
+.grid{align-items:start}
+.f input,.f textarea{flex:1;min-width:0;border:0;outline:0;background:transparent;font:inherit;color:var(--ink);resize:none}
+.f input::placeholder,.f textarea::placeholder{color:#778;opacity:1}
+.f textarea{height:100%}
+.f:focus-within{border-color:var(--acc)}
+body.glass .f input::placeholder,body.glass .f textarea::placeholder,body.glass .f{color:#dde}
+button.bar{border:0;font-family:inherit;line-height:normal;cursor:pointer;width:calc(100% - 26px)}
+.big-s input{flex:1;min-width:0;border:0;outline:0;background:transparent;font:inherit;color:#111;text-shadow:none}
+.big-s b{cursor:pointer;padding:4px 6px}
+.hidden{display:none!important}
+.dots{text-align:center;font-size:7px;letter-spacing:3px;color:#c9c2e8;line-height:12px}.dots span{cursor:pointer}.dots .d{color:var(--acc);font-weight:700}
+.hero{overflow:hidden;touch-action:pan-y}
+.hero .art{object-fit:cover}
+.hero.photo>img.full{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+:where(body.m) .hero.photo{height:auto;aspect-ratio:8/5;padding:0}
+.an-fade>*{animation:fade .7s both}.an-slide>*{animation:slide .6s both}.an-zoom>*{animation:zoom .7s both}
+@keyframes fade{from{opacity:0}}@keyframes slide{from{opacity:0;translate:40px 0}}@keyframes zoom{from{opacity:0;scale:.85}}
+.note{grid-column:1/-1;text-align:center;font-size:9px;font-weight:600;padding:18px}
+:where(body.m) .two>form{width:100%!important}
+.wa{position:fixed;right:16px;bottom:16px;width:36px;height:36px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-content:center;font-size:23px;z-index:20;box-shadow:0 3px 10px #0004;cursor:pointer}.wa i{margin:0!important}
+:where(body.m) .wa{width:52px;height:52px;font-size:32px}
+.tp{position:absolute;right:14px;top:46px;width:150px;border-radius:9px;box-shadow:0 8px 24px #0005;padding:7px;z-index:30;font-size:8.5px;font-weight:600;background:#fff!important;color:#12104a!important;text-shadow:none}
+.tp h5{font-size:9px;margin-bottom:4px}.tp div{display:flex;align-items:center;gap:7px;padding:4px;border-radius:5px}.tp .s{background:#eee8fd}.tp i{width:18px;height:18px;border-radius:50%;border:1px solid #999;flex:none}.tp b{margin-left:auto;color:#5312d0}
+:where(body.m) .tp{top:100px;width:200px;font-size:13px}:where(body.m) .tp h5{font-size:14px}
+.ov{position:fixed;inset:0;background:#0008;z-index:50;display:flex;align-items:center;justify-content:center;padding:14px;text-shadow:none}
+.dlg{background:#fff;color:#12104a;border-radius:14px;width:100%;max-width:420px;max-height:90vh;overflow:auto;padding:20px;font-size:14px;line-height:1.6}
+.dlg h3{margin-bottom:8px;color:#5312d0}.dlg input,.dlg textarea{width:100%;margin:5px 0;padding:10px;border:1px solid #ccc8e0;border-radius:8px;font:inherit}
+.dlg .btn{display:block;width:100%;margin-top:8px;padding:11px;border:0;border-radius:8px;background:#5312d0;color:#fff;font:600 14px Poppins,sans-serif;text-align:center;text-decoration:none;cursor:pointer}
+.dlg .btn.g{background:#eee8fd;color:#5312d0}.dlg .btn.w{background:#1fae54}
+.toast{position:fixed;left:50%;bottom:84px;translate:-50% 0;background:#12104a;color:#fff;padding:10px 16px;border-radius:30px;font-size:13px;z-index:60;width:max-content;max-width:90vw;text-align:center;text-shadow:none}
+.soon{margin:20px 12px;padding:40px 16px!important;text-align:center}.soon h2{position:static;font-size:22px;white-space:normal}.soon p{font-size:10px;margin:10px 0}.soon .pill{display:inline-block;padding:7px 16px;font-size:9px}
